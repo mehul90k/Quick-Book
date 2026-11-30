@@ -1,0 +1,153 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #09090c;
+    color: #f5f5f5;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+.payment-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #111116;
+    border-bottom: 1px solid #27272e;
+}
+
+.logo {
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #e50914;
+}
+
+.payment-header > span {
+    color: #aaa;
+    font-size: 14px;
+}
+
+.payment-container {
+    width: 90%;
+    max-width: 650px;
+    margin: 55px auto;
+}
+
+.payment-container > h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #999;
+    margin-bottom: 30px;
+}
+
+.order-summary,
+.payment-method {
+    background: #15151c;
+    border: 1px solid #292933;
+    border-radius: 14px;
+    padding: 25px;
+    margin-bottom: 22px;
+}
+
+.order-summary h2,
+.payment-method h2 {
+    font-size: 21px;
+    margin-bottom: 20px;
+}
+
+.order-summary p {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    color: #aaa;
+    margin: 15px 0;
+}
+
+.order-summary p span {
+    color: white;
+    text-align: right;
+}
+
+.total {
+    border-top: 1px solid #333;
+    padding-top: 20px;
+    margin-top: 20px;
+    color: #e50914;
+}
+
+.method {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px;
+    background: #202027;
+    border: 1px solid #333;
+    border-radius: 9px;
+    margin: 12px 0;
+    cursor: pointer;
+}
+
+.method:hover {
+    border-color: #e50914;
+}
+
+.method input {
+    accent-color: #e50914;
+    width: 17px;
+    height: 17px;
+}
+
+.method span {
+    font-size: 16px;
+}
+
+#payNow {
+    width: 100%;
+    padding: 16px;
+    margin-top: 20px;
+    background: #e50914;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#payNow:hover {
+    background: #b80710;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+    .payment-container {
+        margin: 30px auto;
+    }
+
+    .payment-container > h1 {
+        font-size: 25px;
+    }
+
+    .payment-header {
+        padding: 18px 5%;
+    }
+
+    .order-summary,
+    .payment-method {
+        padding: 18px;
+    }
+}

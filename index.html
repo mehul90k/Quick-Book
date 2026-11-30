@@ -1,0 +1,275 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quick Book - Movie Booking</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="booking.css">
+    <link rel="stylesheet" href="success.css">
+</head>
+<body>
+
+    <!-- Welcome Screen -->
+    <div class="welcome-screen" id="welcomeScreen">
+        <h1>WELCOME TO <span>Quick Book</span></h1>
+        <p>Your next movie experience starts here.</p>
+    </div>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <h1 class="logo">Quick<span>Book</span></h1>
+
+     <nav>
+    <a href="#home">Home</a>
+    <a href="#movies">Movies</a>
+    <a href="#theatres">Theatres</a>
+    <a href="#releases">Releases</a>
+    <a href="my-bookings.html">My Bookings</a>
+     </nav>
+
+        <div class="search-box">
+            <input type="text" id="movieSearch" placeholder="Search movies...">
+            <button type="button" id="searchBtn">🔍</button>
+        </div>
+
+        <button class="login-btn" id="openLogin">Login</button>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Experience Movies<br>
+                <span>Like Never Before</span>
+            </h1>
+
+            <p>
+                Book your favourite movie tickets in just a few clicks.
+                Discover movies, explore theatres and enjoy your show.
+            </p>
+
+            <a href="#movies" class="hero-btn">Explore Movies</a>
+        </div>
+
+        <div class="hero-image">
+            <img src="images/front.jpg" alt="Cinema Experience">
+        </div>
+    </section>
+
+    <!-- Movies Section -->
+    <section class="movies" id="movies">
+        <h2>Now <span>Showing</span></h2>
+    
+
+        <p class="section-text">
+            Discover the latest movies playing near you.
+        </p>
+
+        <p id="noMovies" style="display:none;">
+            Movie Not Found!
+        </p>
+
+        <div class="movie-container">
+
+            <div class="movie-card">
+                <img src="images/movie1.jpg" alt="Dr Strange">
+                <div class="movie-info">
+                    <h3>Dr Strange in the Multiverse of Madness</h3>
+                    <p>Marvels | Action</p>
+                    <button onclick="bookMovie(this)">Book Now</button>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <img src="images/movie2.jpg" alt="Avengers Endgame">
+                <div class="movie-info">
+                    <h3>Avengers Endgame</h3>
+                    <p>Marvels | Action</p>
+                    <button onclick="bookMovie(this)">Book Now</button>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <img src="images/movie3.jpg" alt="Spider Man">
+                <div class="movie-info">
+                    <h3>Brand New Day: Spiderman</h3>
+                    <p>Marvels | Action</p>
+                    <button onclick="bookMovie(this)">Book Now</button>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <img src="images/movie5.jpg" alt="Ramayana">
+                <div class="movie-info">
+                    <h3>Ramayana</h3>
+                    <p>Sci-Fi | Adventure</p>
+                    <button onclick="bookMovie(this)">Book Now</button>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <img src="images/movie6.jpg" alt="Deadpool">
+                <div class="movie-info">
+                    <h3>Deadpool & Wolverine</h3>
+                    <p>Marvel | Action</p>
+                    <button onclick="bookMovie(this)">Book Now</button>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <img src="images/movie7.jpg" alt="Godzilla">
+                <div class="movie-info">
+                    <h3>Godzilla Minus Zero</h3>
+                    <p>Action | Thriller</p>
+                    <button onclick="bookMovie(this)">Book Now</button>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <img src="images/movie8.jpg" alt="Batman">
+                <div class="movie-info">
+                    <h3>The Batman</h3>
+                    <p>DC | Action</p>
+                    <button onclick="bookMovie(this)">Book Now</button>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <img src="images/movie4.jpg" alt="Doomsday">
+                <div class="movie-info">
+                    <h3>Upcoming Movie: Doomsday</h3>
+                    <p>Marvels | Action</p>
+                    <button onclick="bookMovie(this)">Book Now</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Upcoming Releases -->
+    <section class="releases" id="releases">
+        <h2>Upcoming <span>Releases</span></h2>
+
+        <p class="section-text">
+            Stay updated with upcoming movies, watch trailers and discover their stories.
+        </p>
+
+        <div class="release-container">
+            <div class="release-card">
+                <img src="images/doomsday.jpg" alt="Avengers Doomsday">
+
+                <div class="release-info">
+                    <h3>Avengers: Doomsday</h3>
+
+                    <p class="release-date">
+                        Release Date: 18 December 2026
+                    </p>
+
+                    <p>
+                        A new powerful threat is approaching the Marvel universe.
+                        Earth's heroes must unite once again to face a dangerous
+                        enemy and protect the world from an unimaginable crisis.
+                    </p>
+
+                    <h4>Official Trailer</h4>
+
+                    <iframe
+                        class="trailer"
+                        src="https://www.youtube.com/embed/mWlmcjwV44o"
+                        title="Avengers Doomsday Trailer"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Theatre Section -->
+    <section class="theatres" id="theatres">
+        <h2>Available <span>Theatres</span></h2>
+
+        <div class="theatre-container">
+            <div class="theatre-card">
+                <h3>PVR Cinemas</h3>
+                <p>Location: Moradabad</p>
+                <button>Select Theatre</button>
+            </div>
+
+            <div class="theatre-card">
+                <h3>Cinepolis</h3>
+                <p>Location: Moradabad</p>
+                <button>Select Theatre</button>
+            </div>
+
+            <div class="theatre-card">
+                <h3>Movie Time</h3>
+                <p>Location: Moradabad</p>
+                <button>Select Theatre</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 QuickBook | Movie Ticket Booking</p>
+    </footer>
+
+    <!-- LOGIN / REGISTER POPUP -->
+    <div class="auth-overlay" id="authPopup">
+        <div class="auth-box">
+
+            <button class="close-auth" id="closeAuth">&times;</button>
+
+            <h2 class="auth-logo">QUICK BOOK</h2>
+            <p class="auth-subtitle">Your movie experience starts here</p>
+
+            <div class="auth-tabs">
+                <button class="auth-tab active" id="loginTab">Login</button>
+                <button class="auth-tab" id="registerTab">Register</button>
+            </div>
+
+            <!-- LOGIN FORM -->
+            <form id="loginForm" class="auth-form">
+                <h3>Welcome Back!</h3>
+
+                <input type="email" placeholder="Email Address" required>
+                <input type="password" placeholder="Password" required>
+
+                <button type="submit" class="auth-submit">Login</button>
+
+                <p class="auth-switch">
+                    Don't have an account?
+                    <span id="goRegister">Register</span>
+                </p>
+            </form>
+
+            <!-- REGISTER FORM -->
+            <form id="registerForm" class="auth-form" style="display:none;">
+                <h3>Create Account</h3>
+
+                <input type="text" placeholder="Full Name" required>
+                <input type="email" placeholder="Email Address" required>
+                <input type="tel" placeholder="Phone Number" required>
+                <input type="password" placeholder="Create Password" required>
+                <input type="password" placeholder="Confirm Password" required>
+
+                <button type="submit" class="auth-submit">Create Account</button>
+
+                <p class="auth-switch">
+                    Already have an account?
+                    <span id="goLogin">Login</span>
+                </p>
+            </form>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <!-- <script src="booking.js"></script> -->
+    <script src="success.js"></script>
+
+</body>
+</html>

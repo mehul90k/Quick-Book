@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quick Book | Payment</title>
+    <link rel="stylesheet" href="payment.css">
+</head>
+<body>
+
+    <header class="payment-header">
+        <a href="index.html" class="logo">Quick<span>Book</span></a>
+        <span>Secure Checkout</span>
+    </header>
+
+    <main class="payment-container">
+
+        <h1>Complete Your Payment</h1>
+        <p class="subtitle">You're just one step away from your movie!</p>
+
+        <section class="order-summary">
+            <h2>Booking Summary</h2>
+            <p>Movie: <span id="movie">-</span></p>
+            <p>Theatre: <span id="theatre">-</span></p>
+            <p>Date: <span id="date">-</span></p>
+            <p>Show Time: <span id="time">-</span></p>
+            <p>Seats: <span id="seats">-</span></p>
+            <h2 class="total">Total Amount: ₹<span id="amount">0</span></h2>
+        </section>
+
+        <section class="payment-method">
+            <h2>Select Payment Method</h2>
+
+            <label class="method">
+                <input type="radio" name="payment" value="UPI" checked>
+                <span>📱 UPI Payment</span>
+            </label>
+
+            <label class="method">
+                <input type="radio" name="payment" value="Card">
+                <span>💳 Debit / Credit Card</span>
+            </label>
+
+            <label class="method">
+                <input type="radio" name="payment" value="Net Banking">
+                <span>🏦 Net Banking</span>
+            </label>
+
+            <button id="payNow">Pay Now</button>
+        </section>
+
+    </main>
+
+    <script src="payment.js"></script>
+</body>
+</html>

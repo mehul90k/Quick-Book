@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quick Book | Booking</title>
+    <link rel="stylesheet" href="booking.css">
+</head>
+<body>
+
+    <header class="booking-header">
+        <a href="index.html" class="booking-logo">Quick<span>Book</span></a>
+        <a href="index.html" class="back-home">← Back to Home</a>
+    </header>
+
+    <section class="booking-section" id="bookingSection">
+
+        <h2>Book Your Tickets</h2>
+        <p id="selectedMovie">Movie Name</p>
+
+        <div class="booking-container">
+
+            <div class="booking-step">
+                <h3>01. Select Theatre</h3>
+
+                <div class="theatre-options">
+                    <button class="theatre-option" data-theatre="PVR Cinemas">
+                        <span class="theatre-icon">🎬</span>
+                        <strong>PVR Cinemas</strong>
+                        <small>Premium Experience</small>
+                    </button>
+
+                    <button class="theatre-option" data-theatre="Cinepolis">
+                        <span class="theatre-icon">🎥</span>
+                        <strong>Cinepolis</strong>
+                        <small>Luxury Cinema</small>
+                    </button>
+
+                    <button class="theatre-option" data-theatre="Movie Time">
+                        <span class="theatre-icon">🍿</span>
+                        <strong>Movie Time</strong>
+                        <small>Enjoy Your Movie</small>
+                    </button>
+                </div>
+            </div>
+
+            <div class="booking-step">
+                <h3>02. Select Date</h3>
+                <input type="date" id="bookingDate">
+            </div>
+
+            <div class="booking-step">
+                <h3>03. Select Show Time</h3>
+
+                <div class="show-options">
+                    <button class="show-option" data-time="10:00 AM">10:00 AM</button>
+                    <button class="show-option" data-time="1:00 PM">1:00 PM</button>
+                    <button class="show-option" data-time="4:00 PM">4:00 PM</button>
+                    <button class="show-option" data-time="7:00 PM">7:00 PM</button>
+                    <button class="show-option" data-time="10:00 PM">10:00 PM</button>
+                </div>
+            </div>
+
+            <div class="booking-step">
+                <h3>04. Select Seats</h3>
+
+                <div class="screen-display">SCREEN THIS WAY</div>
+
+                <div class="seat-layout" id="seatLayout"></div>
+
+                <div class="seat-legend">
+                    <span><i class="legend-seat available"></i> Available</span>
+                    <span><i class="legend-seat selected"></i> Selected</span>
+                    <span><i class="legend-seat occupied"></i> Booked</span>
+                </div>
+            </div>
+
+            <div class="booking-summary">
+                <h3>Booking Summary</h3>
+
+                <p>Movie: <span id="summaryMovie">-</span></p>
+                <p>Theatre: <span id="summaryTheatre">-</span></p>
+                <p>Date: <span id="summaryDate">-</span></p>
+                <p>Show Time: <span id="summaryTime">-</span></p>
+                <p>Seats: <span id="summarySeats">-</span></p>
+                <p>Tickets: <span id="summaryTickets">0</span></p>
+
+                <h2>Total: ₹<span id="totalPrice">0</span></h2>
+
+                <button id="confirmBooking" class="confirm-booking">
+                    Confirm Booking
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <script src="booking.js"></script>
+</body>
+</html>

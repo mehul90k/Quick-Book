@@ -1,0 +1,83 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #09090c;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #111;
+    border-bottom: 1px solid #292929;
+}
+
+header h1 {
+    color: #e50914;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+}
+
+header a:hover {
+    color: #e50914;
+}
+
+main {
+    padding: 50px 8%;
+}
+
+h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #aaa;
+    margin-bottom: 30px;
+}
+
+.booking-card {
+    background: #15151a;
+    border: 1px solid #292929;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+.booking-card h3 {
+    color: #e50914;
+    margin-bottom: 15px;
+}
+
+.booking-card p {
+    margin: 10px 0;
+    color: #ddd;
+}
+
+.loading,
+.empty,
+.error {
+    color: #ccc;
+    padding: 20px 0;
+}
+
+@media (max-width: 600px) {
+    main {
+        padding: 30px 5%;
+    }
+
+    header {
+        padding: 18px 5%;
+    }
+}
